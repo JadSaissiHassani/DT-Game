@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://bsne4q57s6mjm" path="res://scenes/killzone.tscn" id="4_u5sy4"]
 [ext_resource type="PackedScene" uid="uid://i2cmdvleo5gy" path="res://scenes/GO!.tscn" id="5_iywne"]
 [ext_resource type="PackedScene" uid="uid://dtrcqngfi4ldv" path="res://scenes/coin.tscn" id="6_p57ef"]
+[ext_resource type="PackedScene" uid="uid://di33l8t4m313b" path="res://scenes/enemi.tscn" id="8_gee14"]
 
 [sub_resource type="Animation" id="Animation_p57ef"]
 length = 0.001
@@ -414,3 +415,7 @@ scale = Vector2(0.24851303, 0.2022193)
 [node name="AnimationPlayer" type="AnimationPlayer" parent="RedBlock" unique_id=2145954252]
 libraries/ = SubResource("AnimationLibrary_vtaks")
 autoplay = &"go!"
+
+[node name="enemi" parent="." unique_id=465406944 instance=ExtResource("8_gee14")]
+position = Vector2(2096, -72)
+scale = Vector2(1.0707268, 1.0125198)
