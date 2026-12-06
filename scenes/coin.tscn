@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dtrcqngfi4ldv"]
 
-[ext_resource type="Script" uid="uid://5jg4tu3ecwcj" path="res://coin.gd" id="1_i64fm"]
+[ext_resource type="Script" uid="uid://5jg4tu3ecwcj" path="res://scripts/coin.gd" id="1_i64fm"]
 [ext_resource type="Texture2D" uid="uid://bvnnffxi35fru" path="res://assets/sprites/coin.png" id="2_11l1o"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0t63x"]
