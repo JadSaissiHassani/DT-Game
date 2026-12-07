@@ -30,9 +30,6 @@ func _physics_process(delta: float) -> void:
 		else:
 			animated_sprite.play("run")
 	else:
-		if shape = animated_sprite.get_node_or_null("CollisionShape2D"):
-			 animated_sprite.play("dead")
-		else:
 		animated_sprite.play("jump")
 	
 		
