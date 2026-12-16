@@ -1,5 +1,5 @@
 ### DT-Game
-A parkout full with dangers like enemies and the risk of faulling of the platform with cool player animation and sounds effects, this game is about a knight who has surpass dangerous enemies that are out to get you, and also the knight has to preform a risky parkour. Think you can beat our game? [Try now](https://dtfive.itch.io/dt-game)
+A parkout full with dangerous things like enemies and the risk of falling of the platform with cool player animation and sounds effects, this game is about a knight who has surpass dangerous enemies that are out to get you, and also the knight has to preform a risky parkour. Think you can beat our game? [Try now](https://dtfive.itch.io/dt-game)
 
 <img width="1154" height="651" alt="Screenshot 2026-12-03 195723" src="https://github.com/user-attachments/assets/94d45fb1-1a42-4ef9-9e49-cdeb74f16ab2" />
 
