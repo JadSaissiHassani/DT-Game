@@ -14,8 +14,15 @@ This is where the player spawns, it is a natural biome supposed to represent the
 
 <img width="1154" height="651" alt="Screenshot 2026-12-03 195723" src="https://github.com/user-attachments/assets/94d45fb1-1a42-4ef9-9e49-cdeb74f16ab2" />
 
-## 
+## After spawn:
+
+A dried up version of the spawn point POI, supposedly meant to show that things are getting darker, spooky:o 
 <img width="1062" height="517" alt="Screenshot 2026-12-07 124953" src="https://github.com/user-attachments/assets/8958b982-f414-4720-a08a-741499f09997" />
+
+## Winter area:
+
+A cold environment after the dried up grass biome, meant to be originally something else, something darker but i had to work with whatever i had.
+
 <img width="1035" height="549" alt="Screenshot 2026-12-07 125040" src="https://github.com/user-attachments/assets/7c8b511b-a761-4cae-92aa-2f63a65d836d" />
 
 ## Desert biome:
